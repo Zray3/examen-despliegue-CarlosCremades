@@ -1,3 +1,4 @@
 Nombre: Carlos Cremades Aleixandre.
 Módulo: Despliegue de aplicaciones web.
-Estado: Terminado.
+<<<<<<< HEAD
+Estado: Terminado y revisado.
